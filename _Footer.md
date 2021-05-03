@@ -1,4 +1,12 @@
 
+참고사이트
+
+KoChat: https://github.com/hyunwoongko/kochat
+chatbot 구현(공주대): http://cedartrees.co.kr/index.php/author/dlgndud/
+보이스봇 설명: https://blog.lgcns.com/1863
+
+
+
 ### Chatbot Inteface Flow
 
 
